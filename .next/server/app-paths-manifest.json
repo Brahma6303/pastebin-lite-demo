@@ -1,0 +1,5 @@
+{
+  "/page": "app/page.js",
+  "/api/pastes/route": "app/api/pastes/route.js",
+  "/api/healthz/route": "app/api/healthz/route.js"
+}
